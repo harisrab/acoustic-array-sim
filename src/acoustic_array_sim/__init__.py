@@ -1,0 +1,2 @@
+"""Acoustic array simulator scaffold."""
+

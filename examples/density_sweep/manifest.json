@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-03-23",
+  "counts": [
+    3,
+    4,
+    6,
+    8,
+    10,
+    15
+  ],
+  "scenarios": [
+    {
+      "name": "density_sweep_03_nodes",
+      "path": "/Users/harisrashid/repos/acoustic-array-sim/examples/density_sweep/density_sweep_03_nodes.json",
+      "node_count": 3
+    },
+    {
+      "name": "density_sweep_04_nodes",
+      "path": "/Users/harisrashid/repos/acoustic-array-sim/examples/density_sweep/density_sweep_04_nodes.json",
+      "node_count": 4
+    },
+    {
+      "name": "density_sweep_06_nodes",
+      "path": "/Users/harisrashid/repos/acoustic-array-sim/examples/density_sweep/density_sweep_06_nodes.json",
+      "node_count": 6
+    },
+    {
+      "name": "density_sweep_08_nodes",
+      "path": "/Users/harisrashid/repos/acoustic-array-sim/examples/density_sweep/density_sweep_08_nodes.json",
+      "node_count": 8
+    },
+    {
+      "name": "density_sweep_10_nodes",
+      "path": "/Users/harisrashid/repos/acoustic-array-sim/examples/density_sweep/density_sweep_10_nodes.json",
+      "node_count": 10
+    },
+    {
+      "name": "density_sweep_15_nodes",
+      "path": "/Users/harisrashid/repos/acoustic-array-sim/examples/density_sweep/density_sweep_15_nodes.json",
+      "node_count": 15
+    }
+  ]
+}

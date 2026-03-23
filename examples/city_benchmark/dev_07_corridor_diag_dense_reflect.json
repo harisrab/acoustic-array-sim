@@ -1,0 +1,415 @@
+{
+  "benchmark_split": "dev",
+  "benchmark_tags": [
+    "nodes:8",
+    "layout:corridor_biased",
+    "trajectory:straight_diagonal",
+    "altitude:30",
+    "source:broadband_prop",
+    "noise:machinery_heavy",
+    "reflection:dense_reflective_clutter"
+  ],
+  "world": {
+    "name": "dev_07_corridor_diag_dense_reflect",
+    "width_m": 3200.0,
+    "height_m": 3200.0
+  },
+  "terrain": {
+    "kind": "flat",
+    "base_height_m": 0.0
+  },
+  "simulation": {
+    "duration_s": 8.0,
+    "sample_rate_hz": 16000,
+    "speed_of_sound_m_s": 343.0,
+    "noise_std": 0.002,
+    "ambient_noise_profile": "machinery_heavy",
+    "ambient_noise_level": 1.2,
+    "mic_gain_std_db": 0.75,
+    "mic_phase_mismatch_deg": 6.0,
+    "mic_time_offset_std_ms": 0.01,
+    "node_clock_offset_std_ms": 0.15,
+    "gcc_window_size": 1024,
+    "gcc_hop_size": 128,
+    "reflection_model": "point_echoes",
+    "reflection_gain": 0.18,
+    "bearing_method": "harmonic_beamformer"
+  },
+  "objects": [
+    {
+      "id": "building_01",
+      "type": "box",
+      "position_m": [
+        980.0,
+        1220.0,
+        40.0
+      ],
+      "size_m": [
+        120.0,
+        90.0,
+        80.0
+      ],
+      "reflectivity": 0.7
+    },
+    {
+      "id": "building_02",
+      "type": "box",
+      "position_m": [
+        1580.0,
+        1480.0,
+        44.0
+      ],
+      "size_m": [
+        160.0,
+        100.0,
+        88.0
+      ],
+      "reflectivity": 0.8
+    },
+    {
+      "id": "building_03",
+      "type": "box",
+      "position_m": [
+        2170.0,
+        1860.0,
+        42.0
+      ],
+      "size_m": [
+        140.0,
+        120.0,
+        84.0
+      ],
+      "reflectivity": 0.8
+    },
+    {
+      "id": "building_04",
+      "type": "box",
+      "position_m": [
+        1260.0,
+        2280.0,
+        38.0
+      ],
+      "size_m": [
+        110.0,
+        140.0,
+        76.0
+      ],
+      "reflectivity": 0.7
+    },
+    {
+      "id": "tower_01",
+      "type": "tower",
+      "position_m": [
+        2460.0,
+        980.0,
+        30.0
+      ],
+      "radius_m": 10.0,
+      "height_m": 60.0,
+      "reflectivity": 0.55
+    },
+    {
+      "id": "cyl_01",
+      "type": "cylinder",
+      "position_m": [
+        1920.0,
+        2440.0,
+        18.0
+      ],
+      "radius_m": 18.0,
+      "height_m": 36.0,
+      "reflectivity": 0.45
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node_01",
+      "position_m": [
+        520.0,
+        640.0,
+        35.0
+      ],
+      "yaw_deg": 63.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_02",
+      "position_m": [
+        1050.0,
+        980.0,
+        41.0
+      ],
+      "yaw_deg": 81.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_03",
+      "position_m": [
+        1600.0,
+        1360.0,
+        31.0
+      ],
+      "yaw_deg": 99.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_04",
+      "position_m": [
+        2120.0,
+        1730.0,
+        43.0
+      ],
+      "yaw_deg": 117.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_05",
+      "position_m": [
+        2640.0,
+        2110.0,
+        33.0
+      ],
+      "yaw_deg": 135.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_06",
+      "position_m": [
+        870.0,
+        1940.0,
+        45.0
+      ],
+      "yaw_deg": 153.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_07",
+      "position_m": [
+        1460.0,
+        2460.0,
+        29.0
+      ],
+      "yaw_deg": 171.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_08",
+      "position_m": [
+        2320.0,
+        920.0,
+        39.0
+      ],
+      "yaw_deg": 189.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "id": "dev_07_corridor_diag_dense_reflect_source",
+    "signal": {
+      "kind": "drone_like",
+      "fundamental_hz": 220.0,
+      "harmonics": 5,
+      "broadband_mix": 0.45,
+      "band_center_hz": 1200.0,
+      "band_width_hz": 2200.0,
+      "amplitude_mod_hz": 15.0,
+      "amplitude_mod_depth": 0.16
+    },
+    "trajectory": {
+      "waypoints": [
+        {
+          "time_s": 0.0,
+          "position_m": [
+            160.0,
+            300.0,
+            30.0
+          ]
+        },
+        {
+          "time_s": 4.0,
+          "position_m": [
+            1580.0,
+            1610.0,
+            30.8
+          ]
+        },
+        {
+          "time_s": 8.0,
+          "position_m": [
+            3080.0,
+            2900.0,
+            31.6
+          ]
+        }
+      ]
+    }
+  }
+}

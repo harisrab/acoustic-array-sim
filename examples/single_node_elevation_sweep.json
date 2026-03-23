@@ -1,0 +1,77 @@
+{
+  "benchmark_split": "dev",
+  "benchmark_tags": ["single_node", "3d_doa", "spherical_array", "elevation_sweep"],
+  "world": {
+    "name": "single_node_elevation_sweep",
+    "width_m": 300.0,
+    "height_m": 300.0
+  },
+  "terrain": {
+    "kind": "flat",
+    "base_height_m": 0.0
+  },
+  "simulation": {
+    "duration_s": 10.0,
+    "sample_rate_hz": 16000,
+    "speed_of_sound_m_s": 343.0,
+    "noise_std": 0.002,
+    "ambient_noise_profile": "quiet_urban",
+    "ambient_noise_level": 0.6,
+    "mic_gain_std_db": 0.4,
+    "mic_phase_mismatch_deg": 3.0,
+    "mic_time_offset_std_ms": 0.005,
+    "node_clock_offset_std_ms": 0.0,
+    "gcc_window_size": 1024,
+    "gcc_hop_size": 128,
+    "reflection_model": "none",
+    "reflection_gain": 0.0,
+    "doa_grid_step_deg": 2.0,
+    "bearing_method": "harmonic_beamformer_3d",
+    "fusion_method": "spatial_likelihood"
+  },
+  "objects": [],
+  "nodes": [
+    {
+      "id": "node_sphere_01",
+      "position_m": [150.0, 150.0, 25.0],
+      "yaw_deg": 0.0,
+      "microphones_m": [
+        [0.0, 0.0631, 0.1021],
+        [0.0, -0.0631, 0.1021],
+        [0.0, 0.0631, -0.1021],
+        [0.0, -0.0631, -0.1021],
+        [0.0631, 0.1021, 0.0],
+        [-0.0631, 0.1021, 0.0],
+        [0.0631, -0.1021, 0.0],
+        [-0.0631, -0.1021, 0.0],
+        [0.1021, 0.0, 0.0631],
+        [0.1021, 0.0, -0.0631],
+        [-0.1021, 0.0, 0.0631],
+        [-0.1021, 0.0, -0.0631]
+      ]
+    }
+  ],
+  "source": {
+    "id": "elevation_sweep_source",
+    "signal": {
+      "kind": "drone_like",
+      "fundamental_hz": 180.0,
+      "harmonics": 6,
+      "broadband_mix": 0.25,
+      "band_center_hz": 1200.0,
+      "band_width_hz": 1800.0,
+      "amplitude_mod_hz": 9.0,
+      "amplitude_mod_depth": 0.18
+    },
+    "trajectory": {
+      "waypoints": [
+        {"time_s": 0.0, "position_m": [230.0, 150.0, 30.0]},
+        {"time_s": 2.0, "position_m": [210.0, 150.0, 55.0]},
+        {"time_s": 4.0, "position_m": [190.0, 150.0, 90.0]},
+        {"time_s": 6.0, "position_m": [170.0, 150.0, 130.0]},
+        {"time_s": 8.0, "position_m": [155.0, 150.0, 170.0]},
+        {"time_s": 10.0, "position_m": [150.0, 150.0, 200.0]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "benchmark_split": "dev",
+  "benchmark_tags": [
+    "nodes:4",
+    "layout:corridor_biased",
+    "trajectory:close_pass",
+    "altitude:25",
+    "source:harmonic_drone_like",
+    "noise:quiet_urban",
+    "reflection:single_building"
+  ],
+  "world": {
+    "name": "dev_03_corridor_close_building",
+    "width_m": 3200.0,
+    "height_m": 3200.0
+  },
+  "terrain": {
+    "kind": "flat",
+    "base_height_m": 0.0
+  },
+  "simulation": {
+    "duration_s": 8.0,
+    "sample_rate_hz": 16000,
+    "speed_of_sound_m_s": 343.0,
+    "noise_std": 0.0015,
+    "ambient_noise_profile": "quiet_urban",
+    "ambient_noise_level": 0.9,
+    "mic_gain_std_db": 0.75,
+    "mic_phase_mismatch_deg": 6.0,
+    "mic_time_offset_std_ms": 0.01,
+    "node_clock_offset_std_ms": 0.15,
+    "gcc_window_size": 1024,
+    "gcc_hop_size": 128,
+    "reflection_model": "point_echoes",
+    "reflection_gain": 0.18,
+    "bearing_method": "harmonic_beamformer"
+  },
+  "objects": [
+    {
+      "id": "building_01",
+      "type": "box",
+      "position_m": [
+        1760.0,
+        1710.0,
+        42.0
+      ],
+      "size_m": [
+        110.0,
+        80.0,
+        84.0
+      ],
+      "color": "#94a3b8",
+      "reflectivity": 0.8
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node_01",
+      "position_m": [
+        520.0,
+        640.0,
+        50.0
+      ],
+      "yaw_deg": 63.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_02",
+      "position_m": [
+        1050.0,
+        980.0,
+        56.0
+      ],
+      "yaw_deg": 81.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_03",
+      "position_m": [
+        1600.0,
+        1360.0,
+        46.0
+      ],
+      "yaw_deg": 99.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_04",
+      "position_m": [
+        2120.0,
+        1730.0,
+        58.0
+      ],
+      "yaw_deg": 117.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "id": "dev_03_corridor_close_building_source",
+    "signal": {
+      "kind": "drone_like",
+      "fundamental_hz": 205.0,
+      "harmonics": 6,
+      "broadband_mix": 0.28,
+      "band_center_hz": 1000.0,
+      "band_width_hz": 1600.0,
+      "amplitude_mod_hz": 12.0,
+      "amplitude_mod_depth": 0.18
+    },
+    "trajectory": {
+      "waypoints": [
+        {
+          "time_s": 0.0,
+          "position_m": [
+            260.0,
+            620.0,
+            25.0
+          ]
+        },
+        {
+          "time_s": 2.5,
+          "position_m": [
+            940.0,
+            1020.0,
+            25.8
+          ]
+        },
+        {
+          "time_s": 5.5,
+          "position_m": [
+            1720.0,
+            1540.0,
+            26.6
+          ]
+        },
+        {
+          "time_s": 8.0,
+          "position_m": [
+            2860.0,
+            2250.0,
+            27.4
+          ]
+        }
+      ]
+    }
+  }
+}

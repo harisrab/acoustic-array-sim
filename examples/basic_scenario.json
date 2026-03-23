@@ -1,0 +1,111 @@
+{
+  "world": {
+    "name": "basic-range",
+    "width_m": 1000.0,
+    "height_m": 1000.0
+  },
+  "terrain": {
+    "kind": "hill",
+    "base_height_m": 0.0,
+    "hill_center_m": [540.0, 520.0],
+    "hill_height_m": 16.0,
+    "hill_sigma_m": 180.0
+  },
+  "simulation": {
+    "duration_s": 8.0,
+    "sample_rate_hz": 16000,
+    "speed_of_sound_m_s": 343.0,
+    "noise_std": 0.002,
+    "mic_gain_std_db": 0.75,
+    "mic_phase_mismatch_deg": 6.0,
+    "mic_time_offset_std_ms": 0.01,
+    "node_clock_offset_std_ms": 0.15,
+    "gcc_window_size": 1024,
+    "gcc_hop_size": 128,
+    "bearing_method": "harmonic_beamformer"
+  },
+  "objects": [
+    {
+      "id": "tower_alpha",
+      "type": "tower",
+      "position_m": [150.0, 180.0, 0.0],
+      "radius_m": 7.0,
+      "height_m": 18.0,
+      "color": "#64748b",
+      "label": "Tower A"
+    },
+    {
+      "id": "warehouse_01",
+      "type": "box",
+      "position_m": [300.0, 640.0, 0.0],
+      "size_m": [90.0, 70.0, 28.0],
+      "color": "#cbd5e1",
+      "label": "Warehouse"
+    },
+    {
+      "id": "generator_yard",
+      "type": "cylinder",
+      "position_m": [760.0, 680.0, 0.0],
+      "radius_m": 20.0,
+      "height_m": 12.0,
+      "color": "#a16207",
+      "label": "Generator"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node_01",
+      "position_m": [150.0, 180.0, 15.0],
+      "yaw_deg": 42.0,
+      "microphones_m": [
+        [0.15, 0.0, 0.0],
+        [0.0, 0.15, 0.0],
+        [-0.15, 0.0, 0.0],
+        [0.0, -0.15, 0.0]
+      ]
+    },
+    {
+      "id": "node_02",
+      "position_m": [430.0, 300.0, 18.0],
+      "yaw_deg": 42.0,
+      "microphones_m": [
+        [0.12, 0.0, 0.0],
+        [0.0, 0.12, 0.0],
+        [-0.12, 0.0, 0.0],
+        [0.0, -0.12, 0.0]
+      ]
+    },
+    {
+      "id": "node_03",
+      "position_m": [520.0, 760.0, 20.0],
+      "yaw_deg": 42.0,
+      "microphones_m": [
+        [0.18, 0.0, 0.0],
+        [0.0, 0.18, 0.0],
+        [-0.18, 0.0, 0.0],
+        [0.0, -0.18, 0.0]
+      ]
+    }
+  ],
+  "source": {
+    "id": "drone_like_source",
+    "signal": {
+      "kind": "drone_like",
+      "fundamental_hz": 180.0,
+      "harmonics": 5,
+      "broadband_mix": 0.35,
+      "band_center_hz": 900.0,
+      "band_width_hz": 1400.0,
+      "amplitude_mod_hz": 11.0,
+      "amplitude_mod_depth": 0.22
+    },
+    "trajectory": {
+      "waypoints": [
+        { "time_s": 0.0, "position_m": [80.0, 100.0, 30.0] },
+        { "time_s": 2.5, "position_m": [300.0, 280.0, 40.0] },
+        { "time_s": 5.5, "position_m": [620.0, 520.0, 45.0] },
+        { "time_s": 8.0, "position_m": [900.0, 850.0, 35.0] }
+      ]
+    }
+  }
+}

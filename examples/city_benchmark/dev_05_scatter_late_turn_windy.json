@@ -1,0 +1,293 @@
+{
+  "benchmark_split": "dev",
+  "benchmark_tags": [
+    "nodes:6",
+    "layout:asymmetric_urban_scatter",
+    "trajectory:late_turn",
+    "altitude:50",
+    "source:harmonic_drone_like",
+    "noise:windy",
+    "reflection:single_wall"
+  ],
+  "world": {
+    "name": "dev_05_scatter_late_turn_windy",
+    "width_m": 3200.0,
+    "height_m": 3200.0
+  },
+  "terrain": {
+    "kind": "flat",
+    "base_height_m": 0.0
+  },
+  "simulation": {
+    "duration_s": 8.0,
+    "sample_rate_hz": 16000,
+    "speed_of_sound_m_s": 343.0,
+    "noise_std": 0.0025,
+    "ambient_noise_profile": "windy",
+    "ambient_noise_level": 1.4,
+    "mic_gain_std_db": 0.75,
+    "mic_phase_mismatch_deg": 6.0,
+    "mic_time_offset_std_ms": 0.01,
+    "node_clock_offset_std_ms": 0.15,
+    "gcc_window_size": 1024,
+    "gcc_hop_size": 128,
+    "reflection_model": "point_echoes",
+    "reflection_gain": 0.18,
+    "bearing_method": "harmonic_beamformer"
+  },
+  "objects": [
+    {
+      "id": "wall_01",
+      "type": "box",
+      "position_m": [
+        1680.0,
+        1550.0,
+        30.0
+      ],
+      "size_m": [
+        220.0,
+        18.0,
+        60.0
+      ],
+      "color": "#64748b",
+      "reflectivity": 0.7
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node_01",
+      "position_m": [
+        520.0,
+        820.0,
+        50.0
+      ],
+      "yaw_deg": 83.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_02",
+      "position_m": [
+        1410.0,
+        520.0,
+        56.0
+      ],
+      "yaw_deg": 101.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_03",
+      "position_m": [
+        2460.0,
+        860.0,
+        46.0
+      ],
+      "yaw_deg": 119.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_04",
+      "position_m": [
+        2660.0,
+        1980.0,
+        58.0
+      ],
+      "yaw_deg": 137.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_05",
+      "position_m": [
+        1910.0,
+        2630.0,
+        48.0
+      ],
+      "yaw_deg": 155.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "node_06",
+      "position_m": [
+        1020.0,
+        2350.0,
+        60.0
+      ],
+      "yaw_deg": 173.0,
+      "microphones_m": [
+        [
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.18,
+          0.0
+        ],
+        [
+          -0.18,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.18,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "source": {
+    "id": "dev_05_scatter_late_turn_windy_source",
+    "signal": {
+      "kind": "drone_like",
+      "fundamental_hz": 205.0,
+      "harmonics": 6,
+      "broadband_mix": 0.28,
+      "band_center_hz": 1000.0,
+      "band_width_hz": 1600.0,
+      "amplitude_mod_hz": 12.0,
+      "amplitude_mod_depth": 0.18
+    },
+    "trajectory": {
+      "waypoints": [
+        {
+          "time_s": 0.0,
+          "position_m": [
+            280.0,
+            3020.0,
+            50.0
+          ]
+        },
+        {
+          "time_s": 3.0,
+          "position_m": [
+            980.0,
+            2380.0,
+            50.8
+          ]
+        },
+        {
+          "time_s": 5.5,
+          "position_m": [
+            1760.0,
+            1910.0,
+            51.6
+          ]
+        },
+        {
+          "time_s": 8.0,
+          "position_m": [
+            2820.0,
+            920.0,
+            52.4
+          ]
+        }
+      ]
+    }
+  }
+}

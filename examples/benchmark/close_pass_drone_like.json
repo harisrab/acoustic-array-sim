@@ -1,0 +1,70 @@
+{
+  "world": {
+    "name": "close-pass-drone-like",
+    "width_m": 1000.0,
+    "height_m": 1000.0
+  },
+  "terrain": {
+    "kind": "hill",
+    "base_height_m": 0.0,
+    "hill_center_m": [540.0, 520.0],
+    "hill_height_m": 16.0,
+    "hill_sigma_m": 180.0
+  },
+  "simulation": {
+    "duration_s": 8.0,
+    "sample_rate_hz": 16000,
+    "speed_of_sound_m_s": 343.0,
+    "noise_std": 0.002,
+    "mic_gain_std_db": 0.75,
+    "mic_phase_mismatch_deg": 6.0,
+    "mic_time_offset_std_ms": 0.01,
+    "node_clock_offset_std_ms": 0.15,
+    "gcc_window_size": 1024,
+    "gcc_hop_size": 128,
+    "bearing_method": "harmonic_beamformer"
+  },
+  "objects": [],
+  "nodes": [
+    {
+      "id": "node_01",
+      "position_m": [150.0, 180.0, 15.0],
+      "yaw_deg": 42.0,
+      "microphones_m": [[0.15, 0.0, 0.0], [0.0, 0.15, 0.0], [-0.15, 0.0, 0.0], [0.0, -0.15, 0.0]]
+    },
+    {
+      "id": "node_02",
+      "position_m": [430.0, 300.0, 18.0],
+      "yaw_deg": 42.0,
+      "microphones_m": [[0.12, 0.0, 0.0], [0.0, 0.12, 0.0], [-0.12, 0.0, 0.0], [0.0, -0.12, 0.0]]
+    },
+    {
+      "id": "node_03",
+      "position_m": [520.0, 760.0, 20.0],
+      "yaw_deg": 42.0,
+      "microphones_m": [[0.18, 0.0, 0.0], [0.0, 0.18, 0.0], [-0.18, 0.0, 0.0], [0.0, -0.18, 0.0]]
+    }
+  ],
+  "source": {
+    "id": "drone_close_pass",
+    "signal": {
+      "kind": "drone_like",
+      "fundamental_hz": 210.0,
+      "harmonics": 6,
+      "broadband_mix": 0.28,
+      "band_center_hz": 1100.0,
+      "band_width_hz": 1700.0,
+      "amplitude_mod_hz": 13.0,
+      "amplitude_mod_depth": 0.18
+    },
+    "trajectory": {
+      "waypoints": [
+        { "time_s": 0.0, "position_m": [80.0, 190.0, 28.0] },
+        { "time_s": 2.0, "position_m": [220.0, 190.0, 30.0] },
+        { "time_s": 4.0, "position_m": [430.0, 260.0, 32.0] },
+        { "time_s": 6.0, "position_m": [620.0, 470.0, 34.0] },
+        { "time_s": 8.0, "position_m": [860.0, 780.0, 34.0] }
+      ]
+    }
+  }
+}
